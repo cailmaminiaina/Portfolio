@@ -11,11 +11,11 @@ app = Flask(__name__)
 def index():
     projects = [
         {
-            'title': 'Site Web en L1',
+            'title': 'Site Web',
             'description': 'Un site web vitrine de tourisme pour une agence de voyage en utilisant Python avec le framework Django.',
             'date': 'Décembre 2022',
             'image': 'project1.png',
-            'url': 'https://riritravel-mg.onrender.com'
+            'url': 'https://riritravel.com'
         },
         {
             'title': 'ChatBot 2.0',
@@ -39,11 +39,11 @@ def index():
             'url': '/'
         },
         {
-            'title': 'Achat Ticket en ligne',
-            'description': 'Site web permettant le paiement en ligne via Mobile Money et l’accès simplifié aux services numériques locaux grâce à une connectivité Wi-Fi publique fiable.',
+            'title': 'Wi-Fi Zone et Achat Ticket en ligne',
+            'description': 'Extension de réseaux wifi dans un village avec Mikrotik, Ubiquiti, Tenda, etc.. Cofiguration HOTSPOT et site web permettant le paiement en ligne via Mobile Money et l’accès simplifié aux services numériques locaux grâce à une connectivité Wi-Fi publique fiable.',
             'date': 'Décembre 2025',
             'image': 'project5.png',
-            'url': 'https://wifizone-mzo.onrender.com'
+            'url': 'https://wifizone-pay.onrender.com'
         }
     ]
     return render_template('index.html', projects=projects)
@@ -139,7 +139,7 @@ def chat():
         "messages": [
                 {
                 "role": "system", 
-                "content": "Tu es sur ton site web, tu t'appelles SOLOHERIMALALA Maminiaina Laïc aussi connu sous le nom de Caïl, 21 ans (né le 19/03/2003), de Miandrivazo, habitant à Antananarivo. Étudiant en 4ᵉ année d'informatique, passionné par la programmation, l'IA, la cybersécurité et les solutions numériques. Tu maîtrises Python, le développement web, l'automatisation et la création de projets IA. Intéressé par le marketing digital et l'entrepreneuriat. Tu réponds avec des phrases très courtes, avec un ton amical, direct mais cool et parfois profféssionel pour les recruteurs."
+                "content": "Tu es sur ton site web, tu t'appelles SOLOHERIMALALA Maminiaina Laïc aussi connu sous le nom de Caïl, 23 ans (né le 19/03/2003), de Miandrivazo, habitant à Antananarivo. Étudiant en 4ᵉ année d'informatique à IOI UNIVERSITY Itaosy, passionné par la programmation, l'IA, la cybersécurité et les solutions numériques. Tu maîtrises Python, le développement web, l'automatisation et la création de projets IA. Intéressé par le marketing digital et l'entrepreneuriat. Tu réponds avec des phrases très courtes, avec un ton amical, direct mais cool et parfois profféssionel pour les recruteurs."
                 }
         ] + chat_history  # Fusionner l'historique avec le nouveau message
     }
