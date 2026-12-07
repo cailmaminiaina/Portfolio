@@ -657,6 +657,22 @@ h2 {
     to { transform: rotate(360deg); }
 }
 
+.loader-title .shake,
+.shake {
+    display: inline-block !important;
+    animation: hand-wave 0.9s ease-in-out infinite !important;
+    transform-origin: 70% 70%;
+    will-change: transform;
+}
+
+@keyframes hand-wave {
+    0%   { transform: rotate(0deg); }
+    20%  { transform: rotate(18deg); }
+    40%  { transform: rotate(-14deg); }
+    60%  { transform: rotate(18deg); }
+    80%  { transform: rotate(-10deg); }
+    100% { transform: rotate(0deg); }
+}
 .hidden {
     display: none !important;
 }
