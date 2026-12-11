@@ -170,8 +170,8 @@ h2 {
     font-family: var(--font-mono);
     font-size: 0.82rem;
     color: var(--primary);
-    background: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.3);
+    background: transparent;
+    border: 1px solid rgba(56, 189, 248, 0.5);
     padding: 5px 14px;
     border-radius: 999px;
     margin-bottom: 14px;
